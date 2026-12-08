@@ -31,6 +31,10 @@
 > **Setup, every option explained, what each patch changes and how to reproduce the numbers:
 > [docs/rx580.md](docs/rx580.md).**
 >
+> **Also running here:** Qwen4-35B-A3B ISTA (`IQ3_XXS`, 35B MoE, ~3B active) with **160K of context** in 8 GB:
+> ~27 tok/s of generation and ~190 tok/s of prompt processing, falling to ~6 tok/s once VRAM spills to system memory.
+> Configuration and real-use numbers: [docs/rx580.md](docs/rx580.md#second-model-qwen4-35b-a3b-ista-iq3_xxs-with-160k-of-context).
+>
 > **Day-to-day use:** [llama-panel](https://github.com/PrivacyPolicy404/llama-panel), a small web panel that starts
 > and stops the models, measures every response and holds the per-model settings. Its
 > [docs/flash-next-rx580.md](https://github.com/PrivacyPolicy404/llama-panel/blob/main/docs/flash-next-rx580.md) has
